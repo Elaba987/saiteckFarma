@@ -9,11 +9,11 @@
 
 window.CONFIG_PROYECTO = {
   firebase: {
-    apiKey:            'PEGA_AQUI_TU_API_KEY',
-    authDomain:        'TU-PROYECTO.firebaseapp.com',
-    projectId:         'TU-PROYECTO',
-    messagingSenderId: '',
-    appId:             ''
+    apiKey:            'AIzaSyA3LB2DLDo2_A7JyncwdbfP9fQoXUGWRQw',
+    authDomain:        'saiteck-farma.firebaseapp.com',
+    projectId:         'saiteck-farma',
+    messagingSenderId: '619699114731',
+    appId:             '1:619699114731:web:26208e96ae86560776a4ae'
   },
 
   // Región donde se publican las Cloud Functions
