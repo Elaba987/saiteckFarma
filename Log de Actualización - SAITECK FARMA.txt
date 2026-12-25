@@ -1,0 +1,37 @@
+Log de Actualización - SAITECK FARMA
+********************************************************************************************************
+
+V a.1.0 - 25 de Diciembre de 2026
+
+Primera versión publicada en GitHub. Reúne las entregas V 1.0 y V 1.0.1 de abajo, que se numeraron antes de este cambio.
+
+********************************************************************************************************
+
+V 1.0.1 - 25 de Diciembre de 2026
+
+Corrección
+- En el Dashboard y los reportes, los importes grandes ya no se parten en dos renglones: la letra se ajusta al ancho de la tarjeta.
+
+********************************************************************************************************
+
+V 1.0 - 25 de Diciembre de 2026
+
+Primera versión de SaiTeck Farma, basada en SaiTeck POS V 1.7.
+
+Nuevo para farmacias
+- Ficha del producto con principio activo, presentación, concentración, categoría, código interno, proveedor, fotografía, almacenamiento y condición de venta.
+- Existencias por lote con fecha de caducidad y proveedor.
+- La venta toma sola el lote que caduca primero. Un lote caducado o retirado no se puede vender.
+- Sección Caducidades: caducados, por caducar y retirados, con baja en un paso.
+- Trazabilidad por producto: de dónde llegó cada lote y en qué ventas salió.
+- Recepción de mercancía por lote, con historial.
+- Antibióticos y controlados piden los datos de la receta antes de cobrar.
+- Reportes de existencias, por caducar, baja rotación, valor del inventario, pérdidas, movimientos y registro de antibióticos.
+- Descuentos en la venta con permiso, y devoluciones al mismo lote.
+
+Se conserva de SaiTeck POS
+- Menú, tarjetas, formularios, configuración, usuarios, roles, NIP, caja, fiado, proveedores, pedidos, reportes, modo sin conexión y tema claro u oscuro.
+
+No se incluye
+- Integraciones con pasarelas de pago. El cobro con tarjeta se registra después de cobrar en la terminal del banco.
+- Venta a granel.

@@ -1,0 +1,21 @@
+{
+  "name": "saiteck-farma",
+  "version": "1.0.0-a.1.0",
+  "private": true,
+  "type": "module",
+  "description": "SaiTeck Farma: el control de tu farmacia, sin complicaciones",
+  "engines": {
+    "node": ">=22.7"
+  },
+  "scripts": {
+    "preparar": "npm install && npm install --prefix functions && npm install --prefix pruebas",
+    "start": "firebase emulators:exec --project demo-saiteck-farma --import=datos-locales --export-on-exit=datos-locales \"node local/demo.mjs\"",
+    "reiniciar-demo": "node -e \"fs.rmSync('datos-locales',{recursive:true,force:true})\"",
+    "test": "npm test --prefix functions && npm test --prefix pruebas",
+    "configurar": "node herramientas/configurar-firebase.mjs",
+    "deploy": "firebase deploy --only firestore,functions,hosting"
+  },
+  "devDependencies": {
+    "firebase-tools": "^13.35.0"
+  }
+}

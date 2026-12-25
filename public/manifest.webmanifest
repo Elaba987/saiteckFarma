@@ -1,0 +1,16 @@
+{
+  "name": "SaiTeck Farma",
+  "short_name": "SaiTeck Farma",
+  "description": "El control de tu farmacia, sin complicaciones: ventas, lotes, caducidades, proveedores y reportes.",
+  "lang": "es-MX",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#17955a",
+  "theme_color": "#17955a",
+  "icons": [
+    { "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
